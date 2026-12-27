@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5f2">
+<title>برای معصومه | از طرف عباس</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+:root{--ink:#35413d;--muted:#75817b;--rose:#c98291;--cream:#fbf8f4;--blue:#8ca9bd;--line:#eadfda}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif;overflow-x:hidden}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:56px 22px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#fff 0,#fbf8f4 52%,#f2e9e5 100%)}
+.glow{position:absolute;width:420px;height:420px;border-radius:50%;background:#e8eff2;filter:blur(75px);opacity:.7;top:8%;left:-170px}
+.glow.two{background:#f2dfe3;top:auto;bottom:-200px;left:auto;right:-120px}
+.hero-inner{position:relative;max-width:760px;z-index:1}
+.eyebrow{letter-spacing:2px;color:var(--rose);font-size:.82rem}
+h1{font-size:clamp(2.6rem,9vw,5.4rem);font-weight:500;line-height:1.35;margin:16px 0}
+h1 span{color:var(--rose)}
+.lead{font-size:clamp(1rem,3vw,1.2rem);line-height:2.2;color:var(--muted);max-width:590px;margin:0 auto 30px}
+.flower-row{font-size:2rem;letter-spacing:12px;margin:25px 0 34px;filter:drop-shadow(0 5px 8px #d7c6c1)}
+.btn{border:0;border-radius:999px;padding:14px 28px;background:var(--ink);color:white;font:inherit;cursor:pointer;transition:.25s;box-shadow:0 10px 24px #35413d22}
+.btn:hover{transform:translateY(-3px);background:#52645d}
+.scroll{display:block;margin-top:55px;color:#9a9d97;font-size:.8rem}
+section{padding:90px 22px}
+.wrap{max-width:850px;margin:auto}
+.section-title{text-align:center;font-size:1.7rem;font-weight:500;margin:0 0 15px}
+.subtitle{text-align:center;color:var(--muted);line-height:2;margin:0 auto 40px;max-width:600px}
+.letter{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(25px,6vw,58px);box-shadow:0 22px 65px #493b3510;position:relative}
+.letter:before{content:"❀";position:absolute;top:18px;left:25px;color:#d9aab2;font-size:1.7rem}
+.letter p{font-size:1.05rem;line-height:2.5;color:#59645e;margin:0 0 20px}
+.signature{text-align:left;color:var(--rose);font-size:1.15rem;margin-top:30px}
+.flowers{background:#f2f5f4}
+.flower-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.flower{background:#fff;border-radius:22px;padding:25px 18px;text-align:center;border:1px solid #e6ece9}
+.flower .emoji{font-size:2.8rem}
+.flower h3{font-weight:500;margin:12px 0 8px}
+.flower p{font-size:.9rem;line-height:2;color:var(--muted);margin:0}
+.note{text-align:center;padding:80px 20px;background:linear-gradient(135deg,#f7eeee,#eef3f5)}
+.note blockquote{font-size:clamp(1.35rem,4vw,2rem);line-height:2.1;max-width:720px;margin:25px auto;color:#586b68}
+.reveal{display:none;margin:24px auto 0;max-width:620px;background:#fff;padding:22px 25px;border-radius:20px;line-height:2.2;color:#64716a;box-shadow:0 10px 30px #35413d10}
+.reveal.show{display:block;animation:up .5s ease}
+footer{text-align:center;padding:35px 20px;color:#8b9690;font-size:.85rem}
+footer .heart{color:var(--rose)}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.petal{position:absolute;top:-30px;opacity:.65;animation:fall linear infinite;color:#d99ca9}
+@keyframes fall{to{transform:translate3d(80px,110vh,0) rotate(540deg);opacity:.08}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.flower-grid{grid-template-columns:1fr}.flower{display:flex;align-items:center;text-align:right;gap:15px}.flower .emoji{min-width:55px}.letter p{font-size:1rem}}
+</style>
+</head>
+<body>
+<div class="petals" id="petals"></div>
+<header class="hero">
+ <div class="glow"></div><div class="glow two"></div>
+ <div class="hero-inner">
+  <div class="eyebrow">چند حرف از ته دل</div>
+  <h1>برای تو، <span>معصومه</span></h1>
+  <p class="lead">برای کسی که حضورش شبیه روشن شدن یک چراغ در انتهای یک شب طولانی‌ست؛ برای لبخندی که دلم نمی‌خواهد حتی برای لحظه‌ای از آن دور باشم.</p>
+  <div class="flower-row">🤍 🌼 🩵 🌼 🤍</div>
+  <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">حرف‌هام رو بخون</button>
+  <span class="scroll">آرام‌آرام بیا پایین ↓</span>
+ </div>
+</header>
+
+<section id="letter">
+ <div class="wrap">
+  <h2 class="section-title">چیزی که دلم می‌خواست بهت بگم</h2>
+  <p class="subtitle">نه برای اینکه همه‌چیز با چند جمله حل شود؛ فقط برای اینکه بدانی چه جایگاهی در دل من داری.</p>
+  <article class="letter">
+   <p>معصومه‌ی عزیزم،</p>
+   <p>گاهی آدم آن‌قدر درگیر حرف‌ها و فکرهای خودش می‌شود که یادش می‌رود مراقب دل کسی باشد که برایش ارزشمند است. شاید بعضی وقت‌ها آن‌طور که باید حواسم به احساساتت نبوده، شاید حرف یا رفتارم باعث شده دلت بگیرد؛ و من دلم نمی‌خواهد ناراحتی تو را ساده از کنار خودم رد کنم.</p>
+   <p>نمی‌خواهم با جمله‌های قشنگ چیزی را کوچک جلوه بدهم یا از تو بخواهم زودتر از چیزی که دلت می‌خواهد، همه‌چیز را فراموش کنی. فقط می‌خواهم بدانی احساست برای من مهم است؛ حتی وقتی سکوت می‌کنی، حتی وقتی حرفی نمی‌زنی.</p>
+   <p>تو برای من شبیه یک دسته گل نرگسی؛ آرام، لطیف و پر از حس خوب. شبیه گل‌های سفید و آبی، که بی‌آنکه بخواهند خودنمایی کنند، حال‌وهوای یک روز را عوض می‌کنند. و چشم‌های سبزت... انگار تکه‌ای از آرامش طبیعت را با خودشان دارند.</p>
+   <p>دوست دارم کنار تو، آدمی باشم که آرامش می‌آورد؛ کسی که بتوانی به حضورش تکیه کنی، نه اینکه مجبور باشی از او دلخوری‌هایت را پنهان کنی. می‌دانم این را باید بیشتر از حرف، با رفتارم نشان بدهم.</p>
+   <p>اگر این روزها چیزی میانمان سنگینی می‌کند، دلم می‌خواهد با صبوری و مهربانی از کنارش عبور کنیم. نه با عجله، نه با اصرار؛ فقط با کمی درک بیشتر و کمی مراقبت بیشتر از دل همدیگر.</p>
+   <p>و در آخر، فقط می‌خواهم یادت بماند که بودنت برای من قشنگ است؛ درست مثل عطر نرگس در یک صبح خنک، درست مثل نور کوچکی که در تاریکی پیدا می‌شود.</p>
+   <div class="signature">با تمام مهرم، عباس 🤍</div>
+  </article>
+ </div>
+</section>
+
+<section class="flowers">
+ <div class="wrap">
+  <h2 class="section-title">چند گل، بهانه‌ای برای تو</h2>
+  <p class="subtitle">هر کدامشان یادآور گوشه‌ای از حس خوبی هستند که با بودنت به دلم می‌آید.</p>
+  <div class="flower-grid">
+   <div class="flower"><div class="emoji">🌼</div><div><h3>نرگس سفید</h3><p>برای لطافت حضورت؛ برای آرامشی که بی‌صدا در دل می‌نشانی.</p></div></div>
+   <div class="flower"><div class="emoji">🩵</div><div><h3>رز آبی</h3><p>برای خاص بودنت؛ برای تمام زیبایی‌هایی که شبیه هیچ‌کس نیستند.</p></div></div>
+   <div class="flower"><div class="emoji">🤍</div><div><h3>رز سفید</h3><p>برای نیت پاک، دل مهربان و شروع دوباره‌ای که می‌تواند آرام‌تر باشد.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="note">
+ <div class="wrap">
+  <div class="eyebrow">یک جمله برای همیشه</div>
+  <blockquote>«بعضی آدم‌ها شبیه بهار نیستند؛<br>خودِ دلیلِ شکفتنِ گل‌ها هستند.»</blockquote>
+  <button class="btn" onclick="document.getElementById('hidden').classList.toggle('show')">یه حرف دیگه هم هست...</button>
+  <div class="reveal" id="hidden">معصومه، قرار نیست همیشه همه‌چیز بی‌نقص باشد. فقط امیدوارم هیچ‌وقت فراموش نکنی که دلم می‌خواهد سهم من از روزهای تو، لبخند و امنیت باشد؛ نه دلخوری و خستگی. 🤍</div>
+ </div>
+</section>
+<footer>ساخته شده با مهر، برای معصومه <span class="heart">♥</span><br>از طرف عباس</footer>
+<script>
+const holder=document.getElementById('petals');
+const symbols=['✿','❀','✧'];
+for(let i=0;i<18;i++){
+ const p=document.createElement('span');p.className='petal';p.textContent=symbols[i%symbols.length];
+ p.style.left=Math.random()*100+'%';p.style.animationDuration=(12+Math.random()*15)+'s';
+ p.style.animationDelay=(-Math.random()*22)+'s';p.style.fontSize=(12+Math.random()*17)+'px';
+ holder.appendChild(p);
+}
+</script>
+</body>
+</html>
